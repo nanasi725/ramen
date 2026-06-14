@@ -1,0 +1,59 @@
+name: ラーメン記録
+description: 食べたラーメン屋、場所、写真、感想を記録します
+title: "[ラーメン] "
+body:
+  - type: input
+    id: shop-name
+    attributes:
+      label: 店名
+      placeholder: 例：中華そば 流。
+    validations:
+      required: true
+
+  - type: input
+    id: address
+    attributes:
+      label: 住所
+      placeholder: 例：東京都北区上十条1-13-2
+    validations:
+      required: true
+
+  - type: input
+    id: map-url
+    attributes:
+      label: 地図URL
+      description: Googleマップなどの店舗ページを入力してください。
+      placeholder: https://maps.google.com/...
+
+  - type: input
+    id: ramen-name
+    attributes:
+      label: 注文したラーメン
+      placeholder: 例：煮干そば
+    validations:
+      required: true
+
+  - type: textarea
+    id: photo
+    attributes:
+      label: 写真
+      description: この欄へ写真をドラッグ＆ドロップしてください。
+      placeholder: 写真をここに追加
+    validations:
+      required: true
+
+  - type: textarea
+    id: comment
+    attributes:
+      label: 感想
+      placeholder: 味、麺、スープ、トッピングなどの感想
+    validations:
+      required: true
+
+  - type: input
+    id: tabelog-url
+    attributes:
+      label: 食べログURL
+      placeholder: https://tabelog.com/...
+    validations:
+      required: true
